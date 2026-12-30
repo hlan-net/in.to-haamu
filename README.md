@@ -1,6 +1,6 @@
 # in.to/haamu
 
-**Haamu is the virtual reference implementation of the IN/TO architecture.** Its name means *ghost* in Finnish. This repository implements a small, deliberately non-physical experimental system, separate from the [in.to architecture](https://github.com/hlan-net/in.to).
+**Haamu is the virtual reference implementation of the in.to architecture.** Its name means *ghost* in Finnish. This repository implements a small, deliberately non-physical experimental system, separate from the [in.to architecture](https://github.com/hlan-net/in.to).
 
 Status: **0.1 prototype**. The first milestone exercises real MCP capability discovery and calls to independent providers over local stdio, with a reproducible scripted test and a replaceable, optional model adapter. It is not a certified or complete in.to implementation, and is not for physical control.
 
