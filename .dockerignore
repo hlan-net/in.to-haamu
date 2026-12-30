@@ -1,0 +1,7 @@
+.git
+.venv
+.haamu
+**/__pycache__
+*.db
+*.db-*
+.env

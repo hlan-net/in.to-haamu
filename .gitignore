@@ -1,0 +1,7 @@
+.venv/
+.haamu/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+.env

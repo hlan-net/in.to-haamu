@@ -1,0 +1,9 @@
+{
+  "steps": [
+    {"endpoint": "sensor", "tool": "observe_distance", "arguments": {}},
+    {"endpoint": "limb", "tool": "move_forward", "arguments": {"steps": 2, "observed_revision": {"result_index": 0, "field": "revision"}}},
+    {"endpoint": "sensor", "tool": "observe_distance", "arguments": {}},
+    {"endpoint": "limb", "tool": "move_forward", "arguments": {"steps": 1, "observed_revision": {"result_index": 2, "field": "revision"}}},
+    {"endpoint": "sensor", "tool": "observe_distance", "arguments": {}}
+  ]
+}

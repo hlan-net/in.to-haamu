@@ -1,0 +1,24 @@
+{
+  "endpoints": [
+    {
+      "id": "sensor",
+      "transport": "mcp-stdio",
+      "provenance": "Operator-prepared demo attachment hint",
+      "locator": {
+        "command": "python3",
+        "args": ["to.haamu-sens/server.py", "--state", ".haamu/sandbox.db"],
+        "cwd": ".."
+      }
+    },
+    {
+      "id": "limb",
+      "transport": "mcp-stdio",
+      "provenance": "Operator-prepared demo attachment hint",
+      "locator": {
+        "command": "python3",
+        "args": ["to.haamu-limb/server.py", "--state", ".haamu/sandbox.db"],
+        "cwd": ".."
+      }
+    }
+  ]
+}

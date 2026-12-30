@@ -1,0 +1,40 @@
+{
+  "providers": {
+    "sensor": {
+      "expected_name": "to.haamu-sens",
+      "expected_version": "0.1.0",
+      "locator": {
+        "command": "python3",
+        "args": ["to.haamu-sens/server.py", "--state", ".haamu/sandbox.db"],
+        "cwd": ".."
+      },
+      "tools": {
+        "observe_distance": {
+          "argument_schema": {"type": "object", "properties": {}, "additionalProperties": false}
+        }
+      }
+    },
+    "limb": {
+      "expected_name": "to.haamu-limb",
+      "expected_version": "0.1.0",
+      "locator": {
+        "command": "python3",
+        "args": ["to.haamu-limb/server.py", "--state", ".haamu/sandbox.db"],
+        "cwd": ".."
+      },
+      "tools": {
+        "move_forward": {
+          "argument_schema": {
+            "type": "object",
+            "properties": {
+              "steps": {"type": "integer", "minimum": 1, "maximum": 2},
+              "observed_revision": {"type": "integer", "minimum": 0}
+            },
+            "required": ["steps", "observed_revision"],
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}
